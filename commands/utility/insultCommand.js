@@ -1,5 +1,4 @@
-import { getInsult } from "../insult";
-
+const getInsult = require("../insult.js");
 const { SlashCommandBuilder } = require("discord.js");
 
 module.exports = {
